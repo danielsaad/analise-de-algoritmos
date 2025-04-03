@@ -14,7 +14,7 @@ plugins:
 sidebar:
   - name: Home
     icon: <i class="fa-solid fa-home"></i>
-    link:
+    link: /
   - name: Plano de Ensino
     icon: <i class="fas fa-calendar"></i>
     link: assets/planejamento/plano-de-ensino.pdf
