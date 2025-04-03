@@ -14,7 +14,7 @@ plugins:
 sidebar:
   - name: Home
     icon: <i class="fa-solid fa-home"></i>
-    link: /
+    link: https://danielsaad.com/analise-de-algoritmos
   - name: Plano de Ensino
     icon: <i class="fas fa-calendar"></i>
     link: assets/planejamento/plano-de-ensino.pdf
