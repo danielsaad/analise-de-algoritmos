@@ -9,7 +9,6 @@ layout: default
 - Relações de Recorrência
     - [Introdução](/assets/aulas/relacoes-de-recorrencia-introducao.pdf)
     - [Método da Substituição](/assets/aulas/relacoes-de-recorrencia-substituicao.pdf)
-    - [Método da Iteração](/assets/aulas/relacoes-de-recorrencia-iteracao.pdf)
     - [Método Mestre](/assets/aulas/relacoes-de-recorrencia-mestre.pdf)
 - Ordenação:
     - [Introdução](/assets/aulas/ordenacao-introducao.pdf)
