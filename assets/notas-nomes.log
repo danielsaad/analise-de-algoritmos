@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2025.3.20)  21 APR 2025 11:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2025.3.20)  21 APR 2025 11:02
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -347,7 +347,7 @@ Here is how much of TeX's memory you used:
 /amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
 ts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
 mr17.pfb>
-Output written on notas-nomes.pdf (3 pages, 62416 bytes).
+Output written on notas-nomes.pdf (3 pages, 62415 bytes).
 PDF statistics:
  68 PDF objects out of 1000 (max. 8388607)
  22 compressed objects within 1 object stream
