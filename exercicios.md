@@ -10,4 +10,4 @@ layout: default
 - [Algoritmos Gulosos](assets/listas-de-exercicios/algoritmos-gulosos.pdf)
 - [Divisão e Conquista](assets/listas-de-exercicios/divisao-e-conquista.pdf)
 - [Programação Dinâmica](assets/listas-de-exercicios/programacao-dinamica.pdf)
-- [NP-Completude](assets/listas-de-exercicios/complexidade-computacional.pdf
+- [NP-Completude](assets/listas-de-exercicios/complexidade-computacional.pdf)
