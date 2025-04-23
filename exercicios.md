@@ -4,10 +4,10 @@ layout: default
 
 # Exercícios
 
-- [Notação Assintótica](assets/listas-de-exercicio/analise-assintotica.pdf)
-- [Relações de Recorrência](assets/listas-de-exercicio/relacoes-de-recorrencia.pdf)
-- [Ordenação]
-- [Algoritmos Gulosos]
-- [Divisão e Conquista]
-- [Programação Dinâmica]
-- [NP-Completude]
+- [Notação Assintótica](assets/listas-de-exercicios/analise-assintotica.pdf)
+- [Relações de Recorrência](assets/listas-de-exercicios/relacoes-de-recorrencia.pdf)
+- [Ordenação](assets/listas-de-exercicios/ordenacao.pdf)
+- [Algoritmos Gulosos](assets/listas-de-exercicios/algoritmos-gulosos.pdf)
+- [Divisão e Conquista](assets/listas-de-exercicios/divisao-e-conquista.pdf)
+- [Programação Dinâmica](assets/listas-de-exercicios/programacao-dinamica.pdf)
+- [NP-Completude](assets/listas-de-exercicios/complexidade-computacional.pdf
