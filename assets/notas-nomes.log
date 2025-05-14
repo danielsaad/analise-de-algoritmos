@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2025.3.20)  21 APR 2025 11:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2025.5.5)  14 MAY 2025 11:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -62,7 +62,7 @@ Package: babel 2023/02/13 3.86 The Babel package
 (/usr/share/texlive/texmf-dist/tex/generic/babel-portuges/brazil.ldf
 Language: portuges 2021/07/09 v1.2t Portuguese support from the babel system
 Package babel Info: Hyphen rules for 'brazil' set to \l@portuguese
-(babel)             (\language81). Reported on input line 111.
+(babel)             (\language70). Reported on input line 111.
 Package babel Info: Making " an active character on input line 143.
 ))
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
@@ -337,7 +337,7 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 ot.pdf>] (./notas-nomes.aux) ) 
 Here is how much of TeX's memory you used:
  5037 strings out of 476041
- 83711 string characters out of 5793174
+ 83711 string characters out of 5793175
  1905388 words of memory out of 6000000
  25438 multiletter control sequences out of 15000+600000
  515322 words of font info for 42 fonts, out of 8000000 for 9000
