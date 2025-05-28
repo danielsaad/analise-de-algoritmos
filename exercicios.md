@@ -9,5 +9,6 @@ layout: default
 - [Ordenação](assets/listas-de-exercicios/ordenacao.pdf)
 - [Algoritmos Gulosos](assets/listas-de-exercicios/algoritmos-gulosos.pdf)
 - [Divisão e Conquista](assets/listas-de-exercicios/divisao-e-conquista.pdf)
+    - [MOJ](https://moj.naquadah.com.br/cgi-bin/contest.sh/saad_aa_2025_1_divisao_e_conquista) 
 - [Programação Dinâmica](assets/listas-de-exercicios/programacao-dinamica.pdf)
 - [NP-Completude](assets/listas-de-exercicios/complexidade-computacional.pdf)
