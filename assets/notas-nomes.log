@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2025.5.5)  28 MAY 2025 16:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2025.5.4)  31 MAY 2025 18:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -316,41 +316,39 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <8> on input line 16.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <6> on input line 16.
-
-[1
-
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
 </home/danielsaad/git/ifb/disciplinas/analise-de-algoritmos/assets/boxplot.pdf,
- id=9, 510.49785pt x 446.65306pt>
+ id=1, 510.49785pt x 445.74342pt>
 File: /home/danielsaad/git/ifb/disciplinas/analise-de-algoritmos/assets/boxplot
 .pdf Graphic file (type pdf)
 <use /home/danielsaad/git/ifb/disciplinas/analise-de-algoritmos/assets/boxplot.
 pdf>
 Package pdftex.def Info: /home/danielsaad/git/ifb/disciplinas/analise-de-algori
-tmos/assets/boxplot.pdf  used on input line 63.
-(pdftex.def)             Requested size: 669.20844pt x 585.57643pt.
+tmos/assets/boxplot.pdf  used on input line 51.
+(pdftex.def)             Requested size: 669.20844pt x 584.38385pt.
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-[2] [3 </home/danielsaad/git/ifb/disciplinas/analise-de-algoritmos/assets/boxpl
-ot.pdf>] (./notas-nomes.aux) ) 
+[1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2 </home/danielsaad/git/i
+fb/disciplinas/analise-de-algoritmos/assets/boxplot.pdf>] (./notas-nomes.aux) )
+ 
 Here is how much of TeX's memory you used:
- 5037 strings out of 476041
- 83711 string characters out of 5793175
- 1905388 words of memory out of 6000000
- 25438 multiletter control sequences out of 15000+600000
+ 5035 strings out of 476041
+ 83695 string characters out of 5793175
+ 1889388 words of memory out of 6000000
+ 25436 multiletter control sequences out of 15000+600000
  515322 words of font info for 42 fonts, out of 8000000 for 9000
  1137 hyphenation exceptions out of 8191
  57i,7n,62p,262b,287s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/public
-/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
-ts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
-mr17.pfb>
-Output written on notas-nomes.pdf (3 pages, 62416 bytes).
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/s
+hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/te
+xlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb>
+Output written on notas-nomes.pdf (2 pages, 58151 bytes).
 PDF statistics:
- 68 PDF objects out of 1000 (max. 8388607)
- 22 compressed objects within 1 object stream
+ 64 PDF objects out of 1000 (max. 8388607)
+ 20 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  6 words of extra memory for PDF output out of 10000 (max. 10000000)
 
