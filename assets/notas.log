@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2025.5.4)  9 JUN 2025 21:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2025.6.25)  15 JUL 2025 13:28
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -335,7 +335,7 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 fb/disciplinas/analise-de-algoritmos/assets/boxplot.pdf>] (./notas.aux) ) 
 Here is how much of TeX's memory you used:
  5033 strings out of 476041
- 83613 string characters out of 5793175
+ 83613 string characters out of 5793174
  1888388 words of memory out of 6000000
  25434 multiletter control sequences out of 15000+600000
  515322 words of font info for 42 fonts, out of 8000000 for 9000
@@ -345,7 +345,7 @@ Here is how much of TeX's memory you used:
 share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/t
 exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/
 texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb>
-Output written on notas.pdf (2 pages, 51474 bytes).
+Output written on notas.pdf (2 pages, 51808 bytes).
 PDF statistics:
  64 PDF objects out of 1000 (max. 8388607)
  20 compressed objects within 1 object stream
