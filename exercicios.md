@@ -12,4 +12,5 @@ layout: default
 - [Divisão e Conquista](assets/listas-de-exercicios/divisao-e-conquista.pdf)
     - [MOJ](https://moj.naquadah.com.br/cgi-bin/contest.sh/saad_aa_2026_1_divisao_e_conquista) 
 - [Programação Dinâmica](assets/listas-de-exercicios/programacao-dinamica.pdf)
+    - [MOJ](https://moj.naquadah.com.br/cgi-bin/contest.sh/saad_aa_2026_1_programacao_dinamica)
 - [NP-Completude](assets/listas-de-exercicios/complexidade-computacional.pdf)
