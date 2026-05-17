@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.2.23)  13 APR 2026 15:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.4.18)  16 MAY 2026 23:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -62,7 +62,7 @@ Package: babel 2023/02/13 3.86 The Babel package
 (/usr/share/texlive/texmf-dist/tex/generic/babel-portuges/brazil.ldf
 Language: portuges 2021/07/09 v1.2t Portuguese support from the babel system
 Package babel Info: Hyphen rules for 'brazil' set to \l@portuguese
-(babel)             (\language70). Reported on input line 111.
+(babel)             (\language81). Reported on input line 111.
 Package babel Info: Making " an active character on input line 143.
 ))
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
@@ -323,7 +323,7 @@ File: /home/danielsaad/git/ifb/disciplinas/analise-de-algoritmos/assets/boxplot
 <use /home/danielsaad/git/ifb/disciplinas/analise-de-algoritmos/assets/boxplot.
 pdf>
 Package pdftex.def Info: /home/danielsaad/git/ifb/disciplinas/analise-de-algori
-tmos/assets/boxplot.pdf  used on input line 51.
+tmos/assets/boxplot.pdf  used on input line 58.
 (pdftex.def)             Requested size: 669.20844pt x 584.75397pt.
 
 
@@ -336,7 +336,7 @@ fb/disciplinas/analise-de-algoritmos/assets/boxplot.pdf>] (./notas.aux) )
 Here is how much of TeX's memory you used:
  5034 strings out of 476041
  83621 string characters out of 5793174
- 1901388 words of memory out of 6000000
+ 1914388 words of memory out of 6000000
  25435 multiletter control sequences out of 15000+600000
  515322 words of font info for 42 fonts, out of 8000000 for 9000
  1137 hyphenation exceptions out of 8191
@@ -345,9 +345,9 @@ Here is how much of TeX's memory you used:
 share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/t
 exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/
 texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb>
-Output written on notas.pdf (2 pages, 56116 bytes).
+Output written on notas.pdf (2 pages, 55856 bytes).
 PDF statistics:
- 70 PDF objects out of 1000 (max. 8388607)
+ 69 PDF objects out of 1000 (max. 8388607)
  20 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  6 words of extra memory for PDF output out of 10000 (max. 10000000)
